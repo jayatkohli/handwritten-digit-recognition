@@ -1,6 +1,6 @@
 # Handwritten Digit Recognition (MNIST)
 
-A comparative handwritten-digit classification project using the MNIST dataset. The notebook evaluates four model families—K-Nearest Neighbours (KNN), Support Vector Machine (SVM), Logistic Regression, and Convolutional Neural Network (CNN)—and compares test accuracy and confusion matrices.
+I built this project to explore handwritten digit recognition using the MNIST dataset. I trained and compared four machine learning and deep learning models: KNN, SVM, Logistic Regression and CNN. I also experimented with different model settings and compared their accuracy using confusion matrices.
 
 ## Results
 
