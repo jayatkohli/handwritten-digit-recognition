@@ -1,0 +1,9 @@
+Model,Configuration,Test accuracy (%),Training + prediction time (s)
+CNN,"64 filters, Adam, 5 epochs",99.16,33.4
+CNN,"32 filters, Adam, 5 epochs",99.10,35.9
+SVM,"RBF kernel, C=2",97.08,58.6
+KNN,"k=3, uniform, Euclidean",95.27,11.9
+KNN,"k=7, uniform, Euclidean",95.18,7.7
+SVM,"Linear kernel, C=2",92.03,24.4
+Logistic Regression,"C=0.1, max_iter=300",91.58,12.8
+Logistic Regression,"C=1.0, max_iter=300",91.45,25.6
